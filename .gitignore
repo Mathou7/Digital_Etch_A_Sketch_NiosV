@@ -1,0 +1,26 @@
+# ---------- Quartus (synt) : tout est régénéré à la compilation ----------
+synt/db/
+synt/incremental_db/
+synt/output_files/
+synt/*.qws
+synt/*.rpt
+synt/c5_pin_model_dump.txt
+
+# ---------- Platform Designer (sopc) : régénéré par "Generate HDL" ----------
+sopc/nios/
+sopc/.qsys_edit/
+synt/.qsys_edit/
+sopc/*.sopcinfo
+
+# ---------- RiscFree / Nios V (soft) ----------
+soft/.metadata/
+soft/app/build/
+# La BSP est régénérée par niosv-bsp : on ne garde que ses réglages
+soft/bsp/*
+!soft/bsp/settings.bsp
+
+# ---------- Divers ----------
+*.bak
+*.log
+.DS_Store
+Thumbs.db
