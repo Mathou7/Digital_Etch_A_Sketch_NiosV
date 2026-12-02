@@ -3,7 +3,7 @@
 
 # 🤖 TP FPGA Avancé  #
 
-<img width="4032" height="2268" alt="FPGA" src="https://github.com/user-attachments/assets/7c169b1f-f641-46bb-b76f-ad23c4d37da1" />
+<img width="1080" height="720" alt="FPGA" src="https://github.com/user-attachments/assets/7c169b1f-f641-46bb-b76f-ad23c4d37da1" />
 
 ### 
 Soft-processeur Nios V/m sur Cyclone V (5CSEBA6U23I7), Quartus Prime 24.1 
@@ -113,4 +113,6 @@ IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE, (z < -128) ? 1 : 0);
 
 Vidéo :
 
-<!-- Glisser la vidéo de l'écran magique ici -->
+https://github.com/user-attachments/assets/01a365e7-4c45-4381-889d-3479561e128b
+
+
