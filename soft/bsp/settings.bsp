@@ -2,12 +2,12 @@
 <sch:Settings xmlns:sch="http://www.altera.com/embeddedsw/bsp/schema">
         <BspType>hal2</BspType>
         <BspVersion>default</BspVersion>
-        <BspGeneratedTimeStamp>2 déc. 2026 14:17:41</BspGeneratedTimeStamp>
-        <BspGeneratedUnixTimeStamp>1796217461822</BspGeneratedUnixTimeStamp>
+        <BspGeneratedTimeStamp>2 déc. 2026 16:48:12</BspGeneratedTimeStamp>
+        <BspGeneratedUnixTimeStamp>1796226492834</BspGeneratedUnixTimeStamp>
         <BspGeneratedLocation>C:\Users\Utilisateur\Desktop\FPGA\tp_nios_v\soft\bsp</BspGeneratedLocation>
         <BspSettingsFile>C:\Users\Utilisateur\Desktop\FPGA\tp_nios_v\soft\bsp\settings.bsp</BspSettingsFile>
         <SopcDesignFile>..\..\sopc\nios.sopcinfo</SopcDesignFile>
-        <SystemFileHash>6cd5e69e80a2802b5a4c8845f11c5c13fe3275b40e6cf6d34c7a49f11d3874</SystemFileHash>
+        <SystemFileHash>6a1fcc74d4978bd7cd2b2a37ca06e9e4cccbd586b3bc4deb1cbf8c35372d49b</SystemFileHash>
         <JdiFile>default</JdiFile>
         <Cpu>intel_niosv_m_0</Cpu>
         <SchemaVersion>1.9</SchemaVersion>
@@ -624,14 +624,20 @@
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
-                <slaveDescriptor>pio_0</slaveDescriptor>
+                <slaveDescriptor>pio_1</slaveDescriptor>
                 <addressRange>0x00030080 - 0x0003008F</addressRange>
                 <addressSpan>16</addressSpan>
                 <attributes/>
         </MemoryMap>
         <MemoryMap>
+                <slaveDescriptor>pio_0</slaveDescriptor>
+                <addressRange>0x00030090 - 0x0003009F</addressRange>
+                <addressSpan>16</addressSpan>
+                <attributes/>
+        </MemoryMap>
+        <MemoryMap>
                 <slaveDescriptor>jtag_uart_0</slaveDescriptor>
-                <addressRange>0x00030090 - 0x00030097</addressRange>
+                <addressRange>0x000300A0 - 0x000300A7</addressRange>
                 <addressSpan>8</addressSpan>
                 <attributes>printable</attributes>
         </MemoryMap>

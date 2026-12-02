@@ -84,4 +84,31 @@ Vidéo :
 
 https://github.com/user-attachments/assets/7838ad51-85eb-4d57-b7b9-1924680ae9c5
 
+## 4. Le retour de l'écran magique
 
+Intégration du télécran de mineure ([Digital_Etch_A_Sketch_Project](https://github.com/Mathou7/Digital_Etch_A_Sketch_Project)) dans le projet Nios V. Le Nios V lit l'accéléromètre et envoie un signal d'effacement au télécran quand la carte est retournée.
+
+### Platform Designer
+- Ajout d'un PIO de sortie de 1 bit (`pio_1`). C'est le seul lien entre le logiciel (accéléromètre) et le matériel (écran).
+
+### VHDL
+- `telecran.vhd` : ajout d'une entrée `i_clear`.
+  - `i_clear` vient du domaine 50 MHz du Nios V alors que le télécran fonctionne à 27 MHz. Il est donc synchronisé par 2 bascules (`r_clear_sync`) pour éviter la métastabilité.
+  - Une détection de front montant (`s_clear_pulse`) génère une impulsion d'un cycle : un retournement de carte ne déclenche qu'un seul effacement.
+  - L'effacement démarre sur `s_left_btn_pulse or s_clear_pulse`, le bouton gauche fonctionne donc toujours.
+- `tp_nios_v.vhd` : ajout des ports HDMI et encodeurs, et instanciation du télécran (`i_clk_50 => i_clk`, `i_clear => s_clear`). Les LEDs restent pilotées par le Nios V (`o_leds => open`).
+
+### Contraintes
+- `tp_nios_v.qsf` : ajout des fichiers du télécran (VHDL, I2C HDMI, PLL) et des pins HDMI et encodeurs. Les pins d'horloge, de reset et de LEDs, déjà présentes, ne sont pas dupliquées.
+- `telecran.sdc` : contrainte d'horloge sur `i_clk` (50 MHz), `derive_pll_clocks` pour le 27 MHz, et `set_false_path` vers `r_clear_sync[0]` car le passage entre les deux horloges est volontairement asynchrone.
+
+### Code C
+Carte à plat, l'axe Z vaut environ +256 (+1 g). Carte retournée, il vaut environ -256 (-1 g). Le seuil de -128 (environ -0,5 g) évite les effacements par accident quand on incline la carte :
+
+```c
+IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE, (z < -128) ? 1 : 0);
+```
+
+Vidéo :
+
+<!-- Glisser la vidéo de l'écran magique ici -->

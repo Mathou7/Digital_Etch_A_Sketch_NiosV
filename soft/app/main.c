@@ -38,6 +38,8 @@ int main()
         y = (rxbuffer[3] << 8) + rxbuffer[2];
         z = (rxbuffer[5] << 8) + rxbuffer[4];
 
+        IOWR_ALTERA_AVALON_PIO_DATA(PIO_1_BASE, (z < -128) ? 1 : 0);
+
         // Niveau à bulle
         led = (y + 256) * 10 / 512;
         if (led < 0) led = 0;
