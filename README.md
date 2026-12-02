@@ -10,7 +10,7 @@ Soft-processeur Nios V/m sur Cyclone V (5CSEBA6U23I7), Quartus Prime 24.1
 [![Version Projet](https://img.shields.io/badge/Version-1.0-blue.svg)](#outils)
 [![Status](https://img.shields.io/badge/status-Terminé-green.svg)](#)
 
-> Réalisation en 6 séances de TP d'un "écran magique" avec de multiples option comme le reset de la page ou la possibilité de lever le stylo
+> Réalisation en 6 séances de TP d'un "écran magique" avec de multiples options comme le reset de la page ou la possibilité de lever le stylo
 
 👥 Équipe : 
 - BIBENS Mathis
