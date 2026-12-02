@@ -1,7 +1,3 @@
-<img width="1033" height="716" alt="Capture d&#39;écran 2026-12-02 173315" src="https://github.com/user-attachments/assets/045dc32b-3256-4902-b3e3-e5e9552a5361" />
-
-
-
 # 🤖 TP FPGA Avancé  #
 
 <img width="1080" height="720" alt="FPGA" src="https://github.com/user-attachments/assets/7c169b1f-f641-46bb-b76f-ad23c4d37da1" />
