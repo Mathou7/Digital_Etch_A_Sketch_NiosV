@@ -1,3 +1,4 @@
+<img width="1033" height="716" alt="Capture d&#39;écran 2026-12-02 173315" src="https://github.com/user-attachments/assets/045dc32b-3256-4902-b3e3-e5e9552a5361" />
 
 
 
@@ -93,7 +94,10 @@ Intégration du télécran de mineure ([Digital_Etch_A_Sketch_Project](https://g
 ### Platform Designer
 - Ajout d'un PIO de sortie de 1 bit (`pio_1`). C'est le seul lien entre le logiciel (accéléromètre) et le matériel (écran).
 
+<img width="1033" height="716" alt="Capture d&#39;écran 2026-12-02 173315" src="https://github.com/user-attachments/assets/c054f9fe-9bc9-43e5-8ca6-f57402d49950" />
+
 ### VHDL
+
 - `telecran.vhd` : ajout d'une entrée `i_clear`.
   - `i_clear` vient du domaine 50 MHz du Nios V alors que le télécran fonctionne à 27 MHz. Il est donc synchronisé par 2 bascules (`r_clear_sync`) pour éviter la métastabilité.
   - Une détection de front montant (`s_clear_pulse`) génère une impulsion d'un cycle : un retournement de carte ne déclenche qu'un seul effacement.
