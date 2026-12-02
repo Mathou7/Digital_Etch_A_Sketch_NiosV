@@ -3,6 +3,8 @@
 
 # 🤖 TP FPGA Avancé  #
 
+<img width="4032" height="2268" alt="FPGA" src="https://github.com/user-attachments/assets/7c169b1f-f641-46bb-b76f-ad23c4d37da1" />
+
 ### 
 Soft-processeur Nios V/m sur Cyclone V (5CSEBA6U23I7), Quartus Prime 24.1 
 
