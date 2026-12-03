@@ -104,6 +104,10 @@ Intégration du télécran de mineure ([Digital_Etch_A_Sketch_Project](https://g
 - `tp_nios_v.qsf` : ajout des fichiers du télécran (VHDL, I2C HDMI, PLL) et des pins HDMI et encodeurs. Les pins d'horloge, de reset et de LEDs, déjà présentes, ne sont pas dupliquées.
 - `telecran.sdc` : contrainte d'horloge sur `i_clk` (50 MHz), `derive_pll_clocks` pour le 27 MHz, et `set_false_path` vers `r_clear_sync[0]` car le passage entre les deux horloges est volontairement asynchrone.
 
+### Register Map Accéléromètre
+
+<img width="793" height="698" alt="Capture d&#39;écran 2026-12-03 081231" src="https://github.com/user-attachments/assets/3f5aa036-f3bb-48a0-aa2a-eec2db66d604" />
+
 ### Code C
 Carte à plat, l'axe Z vaut environ +256 (+1 g). Carte retournée, il vaut environ -256 (-1 g). Le seuil de -128 (environ -0,5 g) évite les effacements par accident quand on incline la carte :
 
